@@ -35,13 +35,14 @@
 
 ## On-Chain Analysis
 
-- [Nansen](https://www.nansen.ai) - AI-powered blockchain analytics, smart money tracking.
 - [Arkham](https://www.arkhamintelligence.com) - On-chain intelligence with AI entity attribution.
-- [Dune Analytics](https://dune.com) - SQL-powered blockchain analytics platform.
-- [DefiLlama](https://defillama.com) - DeFi TVL aggregator with AI insights.
-- [Chainalysis](https://www.chainalysis.com) - Blockchain analysis for compliance and investigations.
-- [Dune AI](https://dune.com/ai) - Natural language to SQL for on-chain queries.
 - [Bubblemaps](https://bubblemaps.io) - Visual token distribution analysis with AI anomaly detection.
+- [Chainalysis](https://www.chainalysis.com) - Blockchain analysis for compliance and investigations.
+- [DefiLlama](https://defillama.com) - DeFi TVL aggregator with AI insights.
+- [Dune AI](https://dune.com/ai) - Natural language to SQL for on-chain queries.
+- [Dune Analytics](https://dune.com) - SQL-powered blockchain analytics platform.
+- [HolderOS](https://holderos.com) - Holder intelligence for token teams; monitors holder wallets 24/7 on Solana & EVM, scores sell-risk from on-chain behavior, and detects exchange deposits and DEX sells early.
+- [Nansen](https://www.nansen.ai) - AI-powered blockchain analytics, smart money tracking.
 
 ## Security Auditing
 
