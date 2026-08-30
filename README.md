@@ -90,6 +90,7 @@
 - [Helius](https://helius.dev) - Solana API with AI-enhanced indexing.
 - [Ironforge](https://ironforge.cloud) - Solana RPC infrastructure.
 - [Coin Metrics](https://coinmetrics.io) - Institutional-grade crypto market data.
+- [Cyrus Relay](https://github.com/ghassan-gaidi/cyrus-relay) - OpenAI-compatible LLM API with per-request USDC pricing via the x402 protocol on Base, Arbitrum, and Polygon. MIT reference implementation. ([Release](https://github.com/ghassan-gaidi/cyrus-relay/releases/tag/v1.0-paid-bot))
 
 ## Research & Papers
 
