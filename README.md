@@ -53,6 +53,7 @@
 - [Olympix](https://olympix.ai) - AI-powered smart contract security analysis.
 - [Snyk](https://snyk.io) - Code security with AI-powered vulnerability detection.
 - [Hera](https://github.com/AmuletResearch/hera) - AI agent for automated smart contract auditing.
+- [HostDeFi](https://hostdefi.com/scan) - Free A+–F token-safety scanner across Solana and 7 EVM chains (mint/freeze authority, liquidity depth, holder concentration). Keyless REST API.
 
 ## Wallet & Portfolio
 
