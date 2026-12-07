@@ -42,6 +42,7 @@
 - [Chainalysis](https://www.chainalysis.com) - Blockchain analysis for compliance and investigations.
 - [Dune AI](https://dune.com/ai) - Natural language to SQL for on-chain queries.
 - [Bubblemaps](https://bubblemaps.io) - Visual token distribution analysis with AI anomaly detection.
+- [AutoCat](https://autocatsol.com/) - Free Solana analytics desk: 3-second rug check, bundle and sniper X-ray, dev-exit tracking, whale cluster maps, and a $10K paper-trading arena.
 
 ## Security Auditing
 
