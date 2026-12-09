@@ -81,6 +81,7 @@
 - [DeFi Llama Borrow](https://defillama.com/borrow) - DeFi lending rate comparison.
 - [Rekt Capital](https://rektcapital.com) - Technical analysis and risk assessment.
 - [CryptoQuant](https://cryptoquant.com) - On-chain data for risk management.
+- [IMBA Wallet Agent MCP & KYT](https://github.com/IMBAwallet/agent-mcp) - Open-source (MIT) Ed25519 prepaid spend-only Agent API, Hosted MCP (`https://imbawallet.com/mcp/docs` & `/mcp/spend`), and OpenAPI 3.0.3 for paid KYT risk screening (`tron_usdt`, `eth`, `btc`), virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 
 ## Data & APIs
 
