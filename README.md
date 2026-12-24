@@ -90,6 +90,7 @@
 - [Helius](https://helius.dev) - Solana API with AI-enhanced indexing.
 - [Ironforge](https://ironforge.cloud) - Solana RPC infrastructure.
 - [Coin Metrics](https://coinmetrics.io) - Institutional-grade crypto market data.
+- [Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) - Connect an AI agent to compare cross-chain bridge quotes and fees over hosted MCP.
 
 ## Research & Papers
 
