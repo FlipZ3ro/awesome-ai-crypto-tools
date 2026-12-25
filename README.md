@@ -84,6 +84,7 @@
 
 ## Data & APIs
 
+- [Vesper by SypherScore MCP & Perp DEX Analytics Toolkit](https://github.com/sdsaw3/perp-dex-analytics-toolkit) - Read-only Streamable HTTP MCP server (`https://sypherscore.com/mcp`, 9 tools, no API key) and zero-dependency Python CLI for 29-venue perp DEX funding rates, 23 24/7 stock/index/metal perps, and 206,974-round execution CPM benchmarks.
 - [CoinGecko API](https://www.coingecko.com/en/api) - Free crypto data API.
 - [Moralis](https://moralis.io) - Web3 API with AI-powered data.
 - [Alchemy](https://www.alchemy.com) - Blockchain developer platform with AI tools.
