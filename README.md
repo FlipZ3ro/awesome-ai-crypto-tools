@@ -32,6 +32,7 @@
 - [SuperBots](https://superbots.finance) - DeFi vaults with automated AI trading strategies.
 - [3Commas](https://3commas.io) - Smart trading bots with TradingView signals integration.
 - [Pionex](https://pionex.com) - 16 free built-in trading bots for crypto.
+- [Sato Agent](https://github.com/satohubai/sato-agent) - Run token swaps and Hyperliquid perpetual trades through an agent, with optional spending limits and a practice mode for swaps.
 
 ## On-Chain Analysis
 
